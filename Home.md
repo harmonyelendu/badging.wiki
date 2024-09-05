@@ -1,1 +1,1 @@
-Welcome to the badging wiki!
+Welcome to the badging wiki!!
